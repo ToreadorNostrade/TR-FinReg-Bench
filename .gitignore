@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+*.pyc
+.env
+results/
+LINKEDIN_POST_TASLAGI.md
