@@ -41,7 +41,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-DATA_DIR = ROOT / "data" / "v0.1"
+DATA_DIR = ROOT / "data"
 RESULTS_DIR = ROOT / "results"
 
 SYSTEM_PROMPT = (
